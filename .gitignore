@@ -1,0 +1,6 @@
+vina_module/*
+!vina_module/autodock_vina.ipynb
+!vina_module/conda_env.md
+checkpoint/*
+data/*
+__pycache__/
